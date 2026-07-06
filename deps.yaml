@@ -1,0 +1,22 @@
+# OpenGod v10.0 依赖清单 — 全部已安装
+# 13个融合项目: 12个🟢真集成 | 1个🟡方法论
+
+dependencies:
+  # pip 包
+  scrapling: true
+  skillopt: true
+  pydantic-ai: true
+  knowledge-storm: false    # pip不可用，可手动 git clone
+
+  # git clone
+  superpowers: true
+  kali-pentest: true
+  TrendRadar: true
+  BettaFish: true
+  dexter: true
+  last30days: true
+  caveman: true
+
+  # npx 按需下载
+  chrome-devtools-mcp: true
+  playwright-mcp: true
