@@ -4,7 +4,7 @@
 >
 > **诚实声明（必读）**：OpenGod 是**方法论 + 路由层**，**不提供任何新能力**。它的上限完全等于你的宿主模型 + 已装工具。它**不会**让弱模型变强，但能让强模型在复杂任务中更有序、更可审计。仓库里多数"融合项目"是**方法论借鉴**（学了思路、用宿主原生能力复刻），不是真的装了那个仓库。
 
-[![OpenGod v10.3](https://img.shields.io/badge/OpenGod-v10.3-7c3aed)](https://github.com/qq381487190/opengod)
+[![OpenGod v10.3](https://img.shields.io/badge/OpenGod-v10.3-7c3aed)](https://github.com/381487190/opengod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Modules](https://img.shields.io/badge/Modules-37-blue)](modules/)
 [![Audit](https://img.shields.io/badge/Audit-Passed-brightgreen)]()
@@ -61,7 +61,7 @@
 
 ```bash
 # 1. 下载
-git clone https://github.com/qq381487190/opengod.git
+git clone https://github.com/381487190/opengod.git
 
 # 2. 加载 SKILL.md 到你的 AI（0 安装即可用 🟢 部分）
 #    WorkBuddy:  @skill:opengod
