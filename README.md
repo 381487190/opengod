@@ -7,7 +7,8 @@
 [![OpenGod v10.3](https://img.shields.io/badge/OpenGod-v10.3-7c3aed)](https://github.com/381487190/opengod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Modules](https://img.shields.io/badge/Modules-37-blue)](modules/)
-[![Audit](https://img.shields.io/badge/Audit-Passed-brightgreen)]()
+[![Vendor](https://img.shields.io/badge/Vendor-8%20repos%20%C2%B7%201855%20SKILLs-success)](VENDOR.md)
+[![Audit](https://img.shields.io/badge/Audit-Passed-brightgreen)](AUDIT.md)
 
 ---
 
@@ -100,6 +101,25 @@ bash setup.sh
 ```
 
 完整清单与触发词见 [modules/INDEX.md](modules/INDEX.md)。
+
+---
+
+## 📦 自带 SKILL 仓库（Vendor）
+
+不再靠你去 `git clone` —— 源码已**真打包进 `vendor/`**，克隆即用：
+
+| 仓库 | 来源 | SKILL 数 | 方向 |
+|------|------|----------|------|
+| **ECC** | [affaan-m/everything-claude-code](https://github.com/affaan-m/ECC) | 889 | 全领域（开发/设计/研究/商业） |
+| **claude-skills** | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 775 | 200+ 领域（C级管理/技术/合规/营销） |
+| **gstack** | [garrytan/gstack](https://github.com/garrytan/gstack) | 59 | Agent 工作流自动化 |
+| **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 47 | 营销策略/增长/文案/转化 |
+| **skills** | [mattpocock/skills](https://github.com/mattpocock/skills) | 39 | TypeScript/React/Next.js 前端 |
+| **claude-mem** | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 20 | 长上下文优化/RAG/记忆管理 |
+| **superpowers** | [obra/superpowers](https://github.com/obra/superpowers) | 14 | Agent 设计模式/代码质量 |
+| **ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 12 | "懒人开发者"方法论（减少 80-94% 代码） |
+
+> 每个仓库保留了原始 LICENSE 与版权声明。另见 [VENDOR.md](VENDOR.md) 中每仓库的细分技能中文说明。
 
 ---
 
