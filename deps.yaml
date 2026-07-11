@@ -1,0 +1,35 @@
+# OpenGod v10.3 依赖清单 — 诚实标注
+# 由 setup.sh 实际检测生成；此处为默认(未运行 setup)状态。
+#
+# 集成深度三档:
+#   🟢 宿主已装 = 调用宿主已提供的能力(技能/MCP/工具)，opengod 不捆绑
+#   🟡 方法论 = 借鉴思路, 用宿主原生能力复刻, 未安装该项目
+#   ⚪ 需安装 = 运行 bash setup.sh 后由真依赖支撑, 从 🟡 变 🟢
+
+installed_native:   # 宿主已装、默认即 🟢 宿主可用（opengod 不捆绑，无需 setup）
+  agnes_skills: true      # agnes-ai / image-gen / video-gen / cms-publisher
+  westock: true           # westock-data / westock-tool
+  neodata: true           # neodata-financial-search
+  wb_finance: true        # wb-finance-skill
+  ima_mcp: true           # ima 知识库 MCP
+  lexiang: true           # 乐享知识库 MCP
+  host_python: true       # 数据分析 / 爬虫执行环境
+  web_tools: true         # WebSearch / WebFetch / Read / Grep / Glob
+
+optional_deps:       # 运行 setup.sh 后安装, 从 🟡 变 🟢
+  scrapling: false        # pip install scrapling[ai]  -> agent-reach 真爬虫
+  skillopt: false         # pip install skillopt       -> hermes 自训练
+  pydantic_ai: false      # pip install pydantic-ai    -> agent-loop
+  knowledge_storm: false  # pip install knowledge-storm -> content-factory
+
+methodology_only:    # 🟡 借鉴思路, 未安装项目, 用宿主能力复刻
+  - obra/superpowers
+  - caveman
+  - TrendRadar
+  - BettaFish
+  - dexter
+  - last30days-skill
+  - kali-pentest
+  - chrome-devtools-mcp
+  - playwright-mcp
+  - Microsoft SkillOpt
