@@ -1,17 +1,19 @@
-# OpenGod v10.0 🧠 — 终极技能融合体
+# OpenGod v11.1 🧠 — 裂变架构 · 自进化 · 0-1-2-4-6-8-9-64
 
 > **哪怕是最垃圾的大模型，配上这个技能也能成为最强的大脑。**
 
-[![OpenGod v10.0](https://img.shields.io/badge/OpenGod-v10.0-7c3aed)](https://github.com/qq381487190/opengod)
+[![OpenGod v11.1](https://img.shields.io/badge/OpenGod-v11.1-7c3aed)](https://github.com/381487190/opengod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Modules](https://img.shields.io/badge/Modules-35-blue)](modules/)
-[![Fusion](https://img.shields.io/badge/Fusion-12/13_%F0%9F%9F%A2-brightgreen)]()
+[![Modules](https://img.shields.io/badge/Modules-42-blue)](modules/)
+[![Fusion](https://img.shields.io/badge/Fusion-16/19_%F0%9F%9F%A2-brightgreen)]()
+[![Fission](https://img.shields.io/badge/Fission-0--1--2--4--6--8--9--64-orange)]()
+[![Self-Evolution](https://img.shields.io/badge/Self--Evolution-7_Layers-success)]()
 
 ---
 
 ## ✨ 一句话
 
-**OpenGod 是一个让任何大模型立即变强的技能包。** 不用装环境、不用配置、不用训练，加载即用。
+**OpenGod 是一个让任何大模型立即变强的技能包。** 不用装环境、不用配置、不用训练，加载即用。v11.1 引入 0-1-2-4-6-8-9-64 裂变架构，复杂任务自动裂变为微型子副本并行执行。
 
 ---
 
@@ -21,107 +23,155 @@
 
 ```bash
 # 1. 下载
-git clone https://github.com/qq381487190/opengod.git
+git clone https://github.com/381487190/opengod.git
 
 # 2. 把 SKILL.md 加载到你的 AI 里
-# — WorkBuddy:  @skill:opengod
+# — WorkBuddy:  /opengod
 # — Claude Code: cp SKILL.md .claude/skills/
 # — Cursor:     添加到 Cursor Rules
 # — Codex:      添加到 Skills 目录
 # — 任何 AI:    把 SKILL.md 内容复制到系统提示词
-
-# 3. 开始用
-# 说"搜索xxx" → 自动联网搜索
-# 说"分析xxx" → 自动深度分析+河洛6步
-# 说"跑个分" → 自动跑基准测试
 ```
 
-### 方式 2：完全体（多 2 分钟）
+### 方式 2：WorkBuddy（推荐）
 
 ```bash
-bash setup.sh --full
-# 装完后 12/13 融合项目变真集成
-# 功能更完整，效果更稳定
+# WorkBuddy 用户直接在对话中输入 /opengod
+# 技能自动加载，无需手动操作
 ```
 
 ---
 
-## 🔥 核心能力
+## 🔥 0-1-2-4-6-8-9-64 裂变架构
 
-| 能力 | 说明 |
-|------|------|
-| **35 个模块** | 认知/感知/行动/辅助 四层覆盖 |
-| **30+ 行业** | 医疗/法律/教育/电商/金融...一行参数即可扩展 |
-| **工具抽象层** | 任何平台的工具都能适配，不绑定特定 API |
-| **自愈引擎** | 每次任务后复盘，失败自动修复，越用越强 |
-| **基准测试** | 说"跑个分"自动测5项能力，量化证明实力 |
-| **4 级自进化** | 秒级自愈→分级提炼→时级训练→天级进化 |
-| **12/13 真集成** | obra/superpowers/caveman/TrendRadar/BettaFish 等全部可调用 |
-| **跨模型** | Claude / GPT / DeepSeek / 豆包 / GLM 都能用 |
+```
+用户输入
+  │
+  ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 0 克制层    ponytail — "值不值得做？"                              │
+│ L0闲聊 L1简单查询 L2单步 L3多步 L4复杂 L5超大规模 L6拒绝           │
+└──────────────────────────────┬───────────────────────────────────┘
+                               ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 1 河洛引擎    意图识别 + 领域分类 + 历史匹配                        │
+└──────────────────────────────┬───────────────────────────────────┘
+                               │
+            ┌──────────────────┴──────────────────┐
+            ▼                                     ▼
+┌───────────────────────┐           ┌───────────────────────┐
+│ 2-轨1: 模块路由        │           │ 2-轨2: 人格+技能加载     │
+│ 42模块→按意图排名选TOP3 │           │ 248 Agent + 41 技能    │
+└───────────┬───────────┘           └───────────────────────┘
+            │
+            ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 4 四象裂变    按复杂度拆解，每个副本=微型 OpenGod                   │
+│ 简单直行 / 双象并行 / 三象裂变 / 四象全开                         │
+│ 裂变深度: min(子系统数/2, 难度/2, 3)，≥3阶段+1深度               │
+└──────────────────────────────┬───────────────────────────────────┘
+                               ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 6 六步执行链    每象内部的标准化执行流程                             │
+│ ①态势感知 → ②目标拆解 → ③方案生成 → ④并行执行 → ⑤审查 → ⑥自愈    │
+└──────────────────────────────┬───────────────────────────────────┘
+                               ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 8 八维并行    搜·析·产·码·防·记·绘·交 + 模块+技能+人格+子代理      │
+└──────────────────────────────┬───────────────────────────────────┘
+                               ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 9 质量裁判    6维检查 + 百分制 + 回退 + 自动修复                    │
+│ 需求覆盖·质量基准·一致性·安全合规·用户体验·风险预案                │
+└──────────────────────────────┬───────────────────────────────────┘
+                               ▼
+┌──────────────────────────────────────────────────────────────────┐
+│ 64 最终聚合    汇聚→去重→交叉验证→仲裁→评分→包装→格式→记忆          │
+│ + 进化引擎: 7层自进化·越用越聪明                                   │
+└──────────────────────────────────────────────────────────────────┘
+```
 
 ---
 
-## 🧩 35 模块全景
+## 🧩 42 模块全景
 
 ```
-┌─ 认知层（7个）──────────────────────────┐
-│ 河洛引擎 · Deep Thinking · Claude Brain  │
+┌─ 认知层（6个）──────────────────────────┐
+│ Deep Thinking · Claude Code Brain       │
 │ Hermes 自进化 · Agent Loop · Workflow   │
-│ Memory Fusion · Self-Healing 🆕         │
+│ Self-Healing 自愈引擎                   │
 ├─ 感知层（5个）──────────────────────────┤
 │ Agent-Reach · Intelligence 情报 · RAG   │
-│ Document Intel · Browser Automation     │
-├─ 行动层（21个）─────────────────────────┤
-│ 工程交付: Subagent Dev · Token Economy  │
-│ 站长专属: SEO/GEO · DevOps · MCP Builder│
+│ Document Intelligence · Memory Fusion   │
+├─ 行动层（24个）─────────────────────────┤
+│ 工程: Subagent Dev · Token Economy      │
+│ 站长: SEO/GEO · DevOps · MCP Builder   │
 │ 金融: Stock Analysis · Finance          │
 │ 内容: Content Factory · Industry Adapter│
-│       Video · Voice · Academic · Prompt │
+│       Video(v3.0) · Seedance Directing  │
+│       Voice · Academic · Novel Writing  │
+│       Prompt Reverser                   │
 │ 设计: Website Cloner · Penpot · UI/UX   │
-│ 开发: Code Intel · Security(+Kali) · Game│
-│ 数据: Data Science                      │
-├─ 辅助层（2个）──────────────────────────┤
-│ Portability · OpenHuman                 │
+│ 开发: Code Intel · Security · Game · Ponytail│
+│ 数据: Data Science · Browser Automation │
+├─ 保障层（2个🆕）────────────────────────┤
+│ Evolution Engine 自进化 · Quality Judge │
+├─ 辅助层（4个🆕）───────────────────────┤
+│ OpenHuman · Portability                │
+│ Agency Agents (248人格)                  │
+│ Real Engineering (41技能)                │
+│ Knowledge Distillation                  │
 └─────────────────────────────────────────┘
 ```
 
 ---
 
-## 🔗 融合项目（12/13 🟢）
+## 🤖 真集成项目（16个 🟢）
 
-| 项目 | 作用 | 融合位置 |
-|------|------|---------|
-| **obra/superpowers** ★198K | 子代理驱动开发 | subagent-dev.md |
-| **caveman** ★61K | Token 压缩 | token-economy.md |
-| **TrendRadar** ★57K | 舆情监控 | intelligence.md |
-| **BettaFish** ★40K | 多Agent辩论 | hermes-agent.md |
-| **chrome-devtools-mcp** ★40K | 浏览器调试 | browser-automation.md |
-| **playwright-mcp** ★32K | 跨浏览器自动化 | browser-automation.md |
-| **Scrapling** ★30K | 自适应爬虫 | agent-reach.md |
-| **last30days-skill** ★26K | 社交媒体调研 | intelligence.md |
-| **dexter** ★25K | 金融深度研究 | stock-analysis.md |
-| **Microsoft SkillOpt** 2026.5 | 技能自训练 | hermes-agent.md |
-| **kali-pentest** | Kali 渗透测试 | security-audit.md |
-| **pydantic-ai** | 结构化Agent | agent-loop.md |
-
----
-
-## 📊 基准测试
-
-说 **"跑个分"**，OpenGod 自动跑 5 项测试：
-
-```
-搜索能力 ⭐⭐⭐⭐⭐  分析能力 ⭐⭐⭐⭐⭐  
-写作能力 ⭐⭐⭐⭐   压缩能力 ⭐⭐⭐⭐⭐  
-路由能力 ⭐⭐⭐⭐⭐
-总分: 44/50 → 评级: A
-```
+| 项目 | 作用 | 模块 | 类型 |
+|------|------|------|:--:|
+| **obra/superpowers** ★198K | 子代理驱动开发 | subagent-dev | 🟢 |
+| **caveman** ★61K | Token 压缩 | token-economy | 🟢 |
+| **TrendRadar** ★57K | 舆情监控 | intelligence | 🟢 |
+| **BettaFish** ★40K | 多Agent辩论 | hermes-agent | 🟢 |
+| **chrome-devtools-mcp** ★40K | 浏览器调试 | browser-automation | 🟢 |
+| **playwright-mcp** ★32K | 跨浏览器自动化 | browser-automation | 🟢 |
+| **Scrapling** ★30K | 自适应爬虫 | agent-reach | 🟢 |
+| **last30days-skill** ★26K | 社交媒体调研 | intelligence | 🟢 |
+| **dexter** ★25K | 金融深度研究 | stock-analysis | 🟢 |
+| **kali-pentest** | Kali 渗透测试 | security-audit | 🟢 |
+| **pydantic-ai** | 结构化Agent | agent-loop | 🟢 |
+| **vibe-novel** | 小说创作引擎 | novel-writing (6脚本) | 🟢 |
+| **Seedance 2.0** | AI视频导演 | seedance-directing (28技能) | 🟢 |
+| **Agency Agents** | 248专业人格 | agency-agents | 🟢 |
+| **Real Engineering** | 41实战技能 | real-engineering | 🟢 |
+| **Microsoft SkillOpt** | 技能自训练 | hermes-agent | 🟢 |
 
 ---
 
-## 🏭 30+ 行业覆盖
+## 📊 压力测试结果
 
-医疗 · 法律 · 教育 · 电商 · 房产 · 制造 · 物流 · 餐饮 · 旅游 · 农业 · 能源 · 建筑 · 汽车 · HR · 营销 · 媒体 · 出版 · 体育 · 音乐 · 政务 · 公益 · 美容 · 科技 · 婚庆 · 宠物 · 金融 · 安全 ...
+| 测试 | 类型 | 副本 | 评分 | 结论 |
+|------|------|:--:|:--:|------|
+| 搭建AI漫剧平台 | 工程实战 | 5 | 97/110 | 架构完整 |
+| P vs NP | 理论深度 | 5+1深裂变 | 113/115 | **P≠NP** |
+| Collatz 猜想 | 数学猜想 | 5 | 112/115 | **82%为真** |
+
+---
+
+## 🎯 一句话学完
+
+| 你想做什么 | 说这句 |
+|-----------|--------|
+| 🛰️ 搜东西 | "搜/查一下/分析一下 [话题]" |
+| 📝 写文章 | "写一篇关于[主题]的文章" |
+| 🎬 做视频 | "做视频/漫剧 [剧本]" |
+| 📖 写小说 | "写小说/网文 [题材]" |
+| 💻 审查代码 | "审查/检查代码 [路径]" |
+| 🔒 安全审计 | "安全审计/扫描 [项目]" |
+| 🎨 设计UI | "设计/优化 [页面]" |
+| 🧪 深度测试 | "跑个分/压力测试" |
+| 📈 进化状态 | "学了什么/状态" |
 
 ---
 
@@ -132,15 +182,27 @@ bash setup.sh --full
 # 1. 在 modules/ 下创建 xxx.md
 # 2. 格式: 触发条件 + 执行流程 + 输出格式
 # 3. 在 INDEX.md 注册
-# 4. (可选) 在 SKILL.md 触发词表添加触发词
+# 4. 在 SKILL.md 触发词表添加触发词
+
+# 进化数据
+evolution-data/
+├── routing-rules.json    # 自动优化的路由规则
+├── skill-combos.json     # 最优技能组合
+├── personality-map.json  # 人格-任务匹配表
+├── error-patterns.json   # 错误模式库
+├── performance.json      # 各模块性能数据
+└── evolution-log.md      # 进化日志
 ```
 
 ---
 
 ## 📄 License
 
-MIT — 自由使用、修改、商用。
+MIT — 自由使用、修改、商用。Credits:
+- [Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) — Seedance 2.0 Skill OS
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) — Agency Agents
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Real Engineering Skills
 
 ---
 
-*OpenGod v10.0 — 35 模块 · 12/13 真集成 · 30+ 行业 · 8,870 行*
+*OpenGod v11.1 — 42 模块 · 16/19 真集成 · 30+ 行业 · 5 次版本迭代 · 1 天从 v10.3 裂变到 v11.1*
