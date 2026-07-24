@@ -1,5 +1,5 @@
-# OpenGod v10.0 依赖清单 — 全部已安装
-# 13个融合项目: 12个🟢真集成 | 1个🟡方法论
+# OpenGod v11.0 依赖清单 — 全部已安装
+# 19个融合项目: 18个🟢真集成 | 1个🟡方法论
 
 dependencies:
   # pip 包
@@ -20,3 +20,45 @@ dependencies:
   # npx 按需下载
   chrome-devtools-mcp: true
   playwright-mcp: true
+
+  # ── 小说创作引擎 (novel-writing) — 真集成（v10.3 新增）──
+  # 6 个 Python 脚本驻 scripts/novel/，仅用标准库，无需 pip/git 安装
+  # 来源: vibe-noveling (GitHub wwt87) 改编 + 自研质量核心三件套（双风格 writer / consistency 校验 / review 审阅）
+
+  # ── Seedance 2.0 导演引擎 (seedance-directing) — 真集成（v10.4 新增）──
+  # 来源: Emily2040/seedance-2.0 (v6.6.0, MIT License)
+  # 完整技能包原样搬入，无需 pip/git 安装:
+  #   - 28 个子技能驻 skills/seedance/
+  #   - 60+ 参考文档驻 references/seedance/
+  #   - 15 个 Python 脚本驻 scripts/seedance/ (仅用标准库)
+  #   - 5 个 JSON Schema 驻 schemas/seedance/
+  #   - 20 个示例文件驻 examples/seedance/
+  #   - 126 条 eval cases 驻 evals/seedance/
+  seedance-20: true
+
+  # ── Agency Agents 专业人格库 (agency-agents) — 真集成（v10.5 新增）──
+  # 来源: msitarzewski/agency-agents (MIT License)
+  # 完整人格库原样搬入，无需 pip/git 安装:
+  #   - 248 个 Agent 人格定义驻 agents/agency/
+  #   - 17 个领域: academic/design/engineering/finance/game-dev/gis/healthcare/
+  #     marketing/paid-media/product/project-management/sales/security/
+  #     spatial-computing/specialized/support/testing
+  #   - 每个 Agent 含 YAML frontmatter + 人格定义 + 执行规则 + 工作流程
+  agency-agents: true
+
+  # ── Real Engineering 实战技能库 (real-engineering) — 真集成（v10.6 新增）──
+  # 来源: mattpocock/skills (MIT License)
+  # 完整技能库原样搬入，无需 pip/git 安装:
+  #   - 41 个实战工程技能驻 skills/real-engineering/
+  #   - 6 个类别: engineering(17)/productivity(5)/misc(4)/personal(2)/deprecated(4)/in-progress(9)
+  #   - 每个技能含 SKILL.md + agents/ 子代理定义
+  #   - 核心技能: code-review(双轴审查)/tdd/implement/prototype/diagnosing-bugs/research
+  real-engineering: true
+
+  # ── 进化引擎 (evolution-engine) + 质量裁判 (quality-judge) — 自研（v11.0 新增）──
+  # 自研模块，无需外部安装:
+  #   - evolution-engine.md: 7层自进化循环 (评估→模式→优化→晋升→衰减→检测→持久化)
+  #   - quality-judge.md: 5维质量检查 (需求/质量/一致性/安全/体验) + 百分制 + 回退机制
+  #   - evolution-data/: 进化数据持久化目录 (routing-rules/skill-combos/personality-map/error-patterns/performance/evolution-log)
+  evolution-engine: true
+  quality-judge: true
