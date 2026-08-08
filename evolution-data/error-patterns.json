@@ -1,1 +1,76 @@
-[]
+{
+  "updated": "2026-08-05 02:14:14",
+  "history": [
+    {
+      "time": "2026-08-05 02:13:55",
+      "runs": 7,
+      "patterns": {
+        "代码运行报错": 1,
+        "代码测试未过": 1,
+        "表达缺漏": 1,
+        "覆盖不足": 2
+      }
+    },
+    {
+      "time": "2026-08-05 02:14:14",
+      "runs": 7,
+      "patterns": {
+        "代码运行报错": 1,
+        "代码测试未过": 1,
+        "表达缺漏": 1,
+        "覆盖不足": 2
+      }
+    }
+  ],
+  "latest_failures": [
+    {
+      "task": "修复反转字符串 bug",
+      "category": "code",
+      "pattern": "代码运行报错",
+      "modes": [
+        "bare",
+        "boosted",
+        "sampling"
+      ],
+      "feedback": "无法解析执行结果:   File \"<string>\", line 19\n    failures.append('  reverse('abc') 执行报错: ' + repr(e))\n                    ^^^^^^"
+    },
+    {
+      "task": "混合运算",
+      "category": "math",
+      "pattern": "代码测试未过",
+      "modes": [
+        "bare"
+      ],
+      "feedback": "期望精确答案 '450'，得到 '350'"
+    },
+    {
+      "task": "骰子概率",
+      "category": "math",
+      "pattern": "表达缺漏",
+      "modes": [
+        "bare",
+        "sampling"
+      ],
+      "feedback": "缺少关键词: 0.166/16.7%"
+    },
+    {
+      "task": "MySQL 优化建议",
+      "category": "fmt",
+      "pattern": "覆盖不足",
+      "modes": [
+        "bare",
+        "sampling"
+      ],
+      "feedback": "命中关键词 2 个，要求至少 3 个（索引、缓存、慢查询、分区、连接池、explain）"
+    },
+    {
+      "task": "提取邮箱地址",
+      "category": "code",
+      "pattern": "覆盖不足",
+      "modes": [
+        "sampling"
+      ],
+      "feedback": "命中关键词 2 个，要求至少 3 个（索引、缓存、慢查询、分区、连接池、explain）"
+    }
+  ]
+}

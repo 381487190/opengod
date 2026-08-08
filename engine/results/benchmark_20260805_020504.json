@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "time": "2026-08-05 02:05:04",
+    "model": "agnes-2.5-flash",
+    "n": 0,
+    "max_retries": 3,
+    "mode": "sampling",
+    "sampling": 3
+  },
+  "bare": null,
+  "sampling": null,
+  "boosted": null
+}

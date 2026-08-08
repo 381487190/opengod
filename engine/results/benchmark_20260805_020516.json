@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "time": "2026-08-05 02:08:06",
+    "model": "agnes-2.5-flash",
+    "n": 6,
+    "max_retries": 3,
+    "mode": "sampling",
+    "sampling": 3
+  },
+  "bare": null,
+  "sampling": {
+    "acc": 83.3,
+    "cat_acc": {
+      "math": 80.0,
+      "fmt": 100.0
+    },
+    "results": [
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "450",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 33.3,
+        "candidates": 3
+      },
+      {
+        "passed": false,
+        "score": 0.0,
+        "answer": "点数和为 7 的概率是 **1/6**。\n\n共有 36 种等可能结果，其中和为 7 的有 (1,6)、(2,5)、(3,4)、(4,3)、(5,2)、(6,1) 共 6 种。",
+        "feedback": "缺少关键词: 0.166/16.7%",
+        "attempts": 1,
+        "seconds": 21.8,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "21",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 22.5,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "5000",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 31.5,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "王五",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 33.6,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "1. **合理使用索引**：为高频查询字段创建索引，避免在索引列上使用函数或表达式，防止索引失效。\n\n2. **优化 SQL 语句**：避免使用 `SELECT *`，只查询需要的字段；尽量使用 `JOIN` 替代子查询；对大表分页查询使用延迟关联优化。\n\n3. **合理设计表结构**：选择合适的数据类型（如用 `TINYINT` 代替 `INT`），避免过长的字符串字段，适当进行表拆分或分区。\n\n4. **调整 MySQL 配置参数**：根据服务器硬件合理设置 `innodb_buffer_pool_size`、`query_cache_size` 等关键参数。\n\n5. **定期维护与监控**：定期执行 `ANALYZE TABLE` 更新统计信息，使用 `EXPLAIN` 分析慢查询，监控并优化慢日志。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 27.4,
+        "candidates": 3
+      }
+    ]
+  },
+  "boosted": null
+}

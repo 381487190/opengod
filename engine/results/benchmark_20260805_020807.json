@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "time": "2026-08-05 02:11:10",
+    "model": "agnes-2.5-flash",
+    "n": 6,
+    "max_retries": 3,
+    "mode": "sampling",
+    "sampling": 3
+  },
+  "bare": null,
+  "sampling": {
+    "acc": 66.7,
+    "cat_acc": {
+      "math": 80.0,
+      "fmt": 0.0
+    },
+    "results": [
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "450",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 28.5,
+        "candidates": 3
+      },
+      {
+        "passed": false,
+        "score": 0.0,
+        "answer": "概率为 **1/6**（约 16.67%）。",
+        "feedback": "缺少关键词: 0.166/16.7%",
+        "attempts": 1,
+        "seconds": 32.0,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "21",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 26.5,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "5000",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 26.9,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "王五",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 29.3,
+        "candidates": 3
+      },
+      {
+        "passed": false,
+        "score": 0.0,
+        "answer": "1. **合理设计索引**：为常用查询字段添加索引，避免在索引列上使用函数或类型转换，防止索引失效。\n\n2. **优化 SQL 语句**：避免使用 `SELECT *`，只查询需要的字段；避免大表全表扫描，尽量使用覆盖索引；合理分页查询，避免 `LIMIT offset, size` 中 offset 过大。\n\n3. **调整服务器配置**：根据业务负载合理配置 `innodb_buffer_pool_size`（建议设为物理内存的 50%~70%）、`innodb_log_file_size`、`query_cache_type` 等关键参数。\n\n4. **定期维护与监控**：使用 `EXPLAIN` 分析慢查询，定期清理无用索引，监控慢查询日志并及时优化。",
+        "feedback": "命中关键词 2 个，要求至少 3 个（索引、缓存、慢查询、分区、连接池、explain）",
+        "attempts": 1,
+        "seconds": 40.1,
+        "candidates": 3
+      }
+    ]
+  },
+  "boosted": null
+}

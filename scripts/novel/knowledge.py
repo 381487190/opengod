@@ -51,7 +51,24 @@ def save(project, data):
 
 
 def parse_kv(s):
-    return json.loads(s) if s else {}
+    if not s:
+        return {}
+    # 兼容单引号（用户手敲最常见）：把 Python 风格单引号转成 JSON 双引号
+    if s.strip().startswith("{"):
+        s = s.strip()
+        # 简单但健壮：单引号键/值 → 双引号
+        import re as _re
+        # 处理 { 'key' : 'value' } 形式：先转键，再转值
+        s = _re.sub(r"'([^']*)'\s*:", r'"\1":', s)
+        s = _re.sub(r":\s*'([^']*)'", r':"\1"', s)
+        # 处理数组 [{'to':'x','type':'y'}]
+        s = _re.sub(r"'([^']*)'", r'"\1"', s)
+    try:
+        return json.loads(s)
+    except json.JSONDecodeError:
+        # 最终兜底：eval 解析 Python 字面量（安全场景：仅本脚本输入）
+        import ast
+        return ast.literal_eval(s)
 
 
 def cmd_init(args):

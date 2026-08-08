@@ -109,7 +109,7 @@
 ### 第7层: 进化数据持久化
 
 ```
-存储位置: C:/Users/Administrator/.workbuddy/skills/opengod/evolution-data/
+存储位置: <opengod 技能根目录>/evolution-data/
 
 文件结构:
   ├── routing-rules.json    # 自动优化的路由规则

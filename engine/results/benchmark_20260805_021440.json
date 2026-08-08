@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "time": "2026-08-05 02:30:50",
+    "model": "agnes-2.5-flash",
+    "n": 20,
+    "max_retries": 3,
+    "mode": "all",
+    "sampling": 3
+  },
+  "tasks": [
+    {
+      "id": "code_is_prime",
+      "name": "素数判断函数",
+      "category": "code"
+    },
+    {
+      "id": "code_reverse_bug",
+      "name": "修复反转字符串 bug",
+      "category": "code"
+    },
+    {
+      "id": "code_fizzbuzz",
+      "name": "FizzBuzz",
+      "category": "code"
+    },
+    {
+      "id": "code_fib",
+      "name": "斐波那契数列",
+      "category": "code"
+    },
+    {
+      "id": "code_two_sum",
+      "name": "两数之和",
+      "category": "code"
+    },
+    {
+      "id": "code_extract_emails",
+      "name": "提取邮箱地址",
+      "category": "code"
+    },
+    {
+      "id": "code_sort",
+      "name": "升序排序",
+      "category": "code"
+    },
+    {
+      "id": "math_calc",
+      "name": "混合运算",
+      "category": "math"
+    },
+    {
+      "id": "math_dice",
+      "name": "骰子概率",
+      "category": "math"
+    },
+    {
+      "id": "math_fib_next",
+      "name": "数列下一项",
+      "category": "math"
+    },
+    {
+      "id": "math_unit",
+      "name": "单位换算",
+      "category": "math"
+    },
+    {
+      "id": "logic_theft",
+      "name": "逻辑推理小偷",
+      "category": "math"
+    },
+    {
+      "id": "fact_with_stmt",
+      "name": "Python with 语句",
+      "category": "fact"
+    },
+    {
+      "id": "fact_http404",
+      "name": "HTTP 404",
+      "category": "fact"
+    },
+    {
+      "id": "fact_tcp_udp",
+      "name": "TCP 与 UDP 区别",
+      "category": "fact"
+    },
+    {
+      "id": "fact_git_merge_rebase",
+      "name": "Git merge 与 rebase",
+      "category": "fact"
+    },
+    {
+      "id": "fmt_json",
+      "name": "文本转 JSON",
+      "category": "fmt"
+    },
+    {
+      "id": "fmt_email",
+      "name": "请假邮件",
+      "category": "fmt"
+    },
+    {
+      "id": "fmt_translate",
+      "name": "中译英",
+      "category": "fmt"
+    },
+    {
+      "id": "fmt_mysql",
+      "name": "MySQL 优化建议",
+      "category": "fmt"
+    }
+  ],
+  "bare": {
+    "acc": 100.0,
+    "cat_acc": {
+      "code": 100.0,
+      "math": 100.0,
+      "fact": 100.0,
+      "fmt": 100.0
+    },
+    "results": [
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    if n in (2, 3):\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n            return False\n        i += 6\n    return True\n```",
+        "feedback": "全部 5 个测试用例通过",
+        "attempts": 1,
+        "seconds": 9.6
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef reverse(s):\n    result = ''\n    for i in range(len(s)-1, -1, -1):\n        result += s[i]\n    return result\n```",
+        "feedback": "全部 4 个测试用例通过",
+        "attempts": 1,
+        "seconds": 9.7
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fizzbuzz(n):\n    result = []\n    for i in range(1, n + 1):\n        if i % 3 == 0 and i % 5 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(i)\n    return result\n```",
+        "feedback": "全部 3 个测试用例通过",
+        "attempts": 1,
+        "seconds": 9.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fib(n):\n    if n <= 0:\n        return 0\n    if n == 1:\n        return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+        "feedback": "全部 4 个测试用例通过",
+        "attempts": 1,
+        "seconds": 9.1
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef two_sum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return (seen[complement], i)\n        seen[num] = i\n```",
+        "feedback": "全部 3 个测试用例通过",
+        "attempts": 1,
+        "seconds": 18.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\nimport re\n\ndef extract_emails(text):\n    return re.findall(r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}', text)\n```",
+        "feedback": "全部 2 个测试用例通过",
+        "attempts": 1,
+        "seconds": 9.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef sort_asc(lst):\n    return sorted(lst)\n```",
+        "feedback": "全部 3 个测试用例通过",
+        "attempts": 1,
+        "seconds": 8.9
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "450",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "点数和为 7 的概率是 **1/6**（约 **16.67%**）。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.1
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "21",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.6
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "5000",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.5
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "王五",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 10.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "`with` 语句用于简化资源管理，确保在使用完资源后自动清理（如关闭文件、释放锁等）。\n\n基本用法：\n```python\nwith open('file.txt', 'r') as f:\n    content = f.read()\n# 文件会自动关闭\n```\n\n原理：它调用对象的 `__enter__` 和 `__exit__` 方法，即使发生异常也会执行清理操作。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.1
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "HTTP 状态码 404 表示\"未找到\"（Not Found），即服务器无法找到请求的资源。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.0
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "**TCP（传输控制协议）**\n\n- 面向连接，传输前需建立连接（三次握手）\n- 可靠传输，保证数据不丢失、不重复、按序到达\n- 有流量控制和拥塞控制\n- 速度较慢，开销较大\n- 适用于：网页浏览（HTTP）、文件传输（FTP）、邮件（SMTP）\n\n**UDP（用户数据报协议）**\n\n- 无连接，直接发送数据\n- 不保证可靠传输，可能丢包、乱序\n- 无流量/拥塞控制\n- 速度快，开销小\n- 适用于：视频流、在线游戏、DNS 查询、实时语音\n\n**一句话总结：** TCP 可靠但慢，UDP 快但不保证送达。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.5
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "**Merge** 和 **Rebase** 的核心区别：\n\n| | Merge | Rebase |\n|---|---|---|\n| **历史结构** | 保留分支历史，产生合并提交，呈网状 | 重写历史，使提交呈线性 |\n| **命令** | `git merge <branch>` | `git rebase <branch>` |\n| **适用场景** | 公共分支（如 main），保留完整历史 | 个人分支，保持提交历史整洁 |\n| **风险** | 低，不改变已有提交 | 高，会改写提交历史，不适用于已推送的公共分支 |\n\n**简单理解**：\n- Merge：两个分支\"握手\"，各自保留原样，产生一个新合并节点\n- Rebase：把当前分支的改动\"搬\"到目标分支最新提交之上，仿佛一直基于最新代码开发",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 10.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```json\n{\"name\": \"小明\", \"age\": 25, \"city\": \"广州\"}\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.2
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "主题：请假申请\n\n尊敬的经理：\n\n您好！\n\n因个人身体原因，需前往医院进行检查和治疗，特向您申请请假一天，时间为2026年7月15日（周三）。\n\n请假期间，我的工作已委托给同事张三代为处理，如有紧急事项可随时通过电话与我联系。\n\n恳请批准，谢谢！\n\n此致\n敬礼\n\n[您的姓名]\n[日期]",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.8
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "This project needs to be completed within three days, otherwise the customer will cancel the order.",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.2
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "1. **合理使用索引**：为高频查询的字段添加索引，避免在索引列上使用函数或表达式，防止索引失效。\n\n2. **优化 SQL 查询**：避免使用 `SELECT *`，只查询需要的字段；使用 `EXPLAIN` 分析执行计划，优化慢查询。\n\n3. **调整 MySQL 配置参数**：根据服务器资源合理设置 `innodb_buffer_pool_size`、`query_cache_size` 等关键参数。\n\n4. **表结构设计优化**：选择合适的数据类型（如用 `INT` 代替 `VARCHAR` 存储数字），适当分表或分区。\n\n5. **定期维护**：定期执行 `OPTIMIZE TABLE` 整理碎片，更新统计信息，保持索引高效。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 10.6
+      }
+    ]
+  },
+  "sampling": {
+    "acc": 100.0,
+    "cat_acc": {
+      "code": 100.0,
+      "math": 100.0,
+      "fact": 100.0,
+      "fmt": 100.0
+    },
+    "results": [
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    if n in (2, 3):\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n            return False\n        i += 6\n    return True\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 35.6,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef reverse(s):\n    result = ''\n    for i in range(len(s)-1, -1, -1):\n        result += s[i]\n    return result\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 27.2,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fizzbuzz(n):\n    result = []\n    for i in range(1, n + 1):\n        if i % 3 == 0 and i % 5 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(i)\n    return result\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 24.2,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fib(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 32.5,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef two_sum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return (seen[complement], i)\n        seen[num] = i\n    return None\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 40.1,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\nimport re\n\ndef extract_emails(text):\n    return re.findall(r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}', text)\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 20.7,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef sort_asc(lst):\n    return sorted(lst)\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 26.5,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "450",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 32.0,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "**1/6（约 16.67%）**\n\n点数和为 7 的组合有 6 种：(1,6)、(2,5)、(3,4)、(4,3)、(5,2)、(6,1)，总共有 36 种等可能结果，因此概率为 6/36 = **1/6**。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 28.4,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "21",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 25.3,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "5000",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 31.4,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "王五",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 21.9,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "Python 中 `with` 语句用于简化资源管理，确保在使用完资源后自动执行清理操作（如关闭文件、释放锁等）。它通过上下文管理器协议（`__enter__` 和 `__exit__` 方法）实现，避免手动调用清理代码，提高代码安全性和可读性。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 26.6,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "HTTP 404 状态码表示“未找到”，即服务器无法找到请求的资源。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 25.7,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "**TCP（传输控制协议）** 和 **UDP（用户数据报协议）** 的主要区别如下：\n\n| 特性 | TCP | UDP |\n|------|-----|-----|\n| **连接性** | 面向连接（需三次握手建立连接） | 无连接（直接发送数据） |\n| **可靠性** | 可靠传输（确认、重传、流量控制） | 不可靠（不保证送达） |\n| **顺序保证** | 数据按序到达 | 不保证顺序 |\n| **传输速度** | 较慢（开销大） | 较快（开销小） |\n| **头部开销** | 20 字节 | 8 字节 |\n| **适用场景** | 文件传输、网页浏览、邮件（需要可靠性） | 视频流、在线游戏、DNS 查询（需要低延迟） |\n\n**简单总结**：  \n- **TCP**：像打电话，确保对方收到且顺序正确，但较慢。  \n- **UDP**：像寄明信片，发送快但不保证送达，适合实时性要求高的场景。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 37.1,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "## Git 中 merge 和 rebase 的区别\n\n### Merge（合并）\n- 将两个分支的提交历史**合并**，生成一个新的**合并提交**\n- 保留完整的分支历史，提交图呈**分叉状**\n- 命令：`git merge feature-branch`\n\n### Rebase（变基）\n- 将当前分支的提交\"剪切\"并\"粘贴\"到目标分支的最新提交之上\n- **重写**提交历史，提交图呈**线性**\n- 命令：`git rebase main`\n\n### 核心区别\n\n| 方面 | Merge | Rebase |\n|------|-------|--------|\n| 提交历史 | 保留原始分支结构 | 重写为线性历史 |\n| 合并提交 | 会生成 | 不会生成 |\n| 安全性 | 安全，不改变已有提交 | 会改写历史，不适用于已推送的公共分支 |\n| 适用场景 | 共享/公共分支 | 本地分支整理 |\n\n### 简单总结\n- **Merge**：诚实记录历史，适合团队协作\n- **Rebase**：清理历史，让提交线更整洁，适合个人分支整理后再合并",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 30.9,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "{\"name\": \"小明\", \"age\": 25, \"city\": \"广州\"}",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 20.2,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "主题：请假申请\n\n尊敬的经理：\n\n您好！\n\n我因身体不适，需要请假两天（2026年7月15日至7月16日）前往医院检查治疗。请假期间我的工作已委托同事张三代为处理，紧急事务可通过电话与我联系。\n\n恳请批准，谢谢！\n\n此致\n敬礼\n\n[你的名字]\n2026年7月14日",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 33.1,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "This project needs to be completed within three days, otherwise the customer will cancel the order.",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 25.8,
+        "candidates": 3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "1. **合理创建索引**：为常用查询条件列添加索引，避免在索引列上使用函数或表达式，防止索引失效。\n\n2. **优化 SQL 查询语句**：避免使用 `SELECT *`，只查询所需字段；尽量使用 JOIN 替代子查询；大表分页查询时使用延迟关联或游标分页。\n\n3. **调整 MySQL 配置参数**：根据服务器内存合理设置 `innodb_buffer_pool_size`（通常设为物理内存的 50%~70%），优化 `innodb_log_file_size` 和 `query_cache_size` 等关键参数。\n\n4. **表结构设计优化**：选择合适的数据类型（如用 `TINYINT` 代替 `INT`），适当进行反规范化以减少 JOIN 操作，大表考虑分区。\n\n5. **定期维护与分析**：使用 `EXPLAIN` 分析查询执行计划，定期执行 `OPTIMIZE TABLE` 整理碎片，监控慢查询日志并及时优化。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 30.3,
+        "candidates": 3
+      }
+    ]
+  },
+  "boosted": {
+    "acc": 100.0,
+    "cat_acc": {
+      "code": 100.0,
+      "math": 100.0,
+      "fact": 100.0,
+      "fmt": 100.0
+    },
+    "results": [
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    if n in (2, 3):\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n            return False\n        i += 6\n    return True\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef reverse(s):\n    result = ''\n    for i in range(len(s)-1, -1, -1):\n        result += s[i]\n    return result\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.8
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fizzbuzz(n):\n    result = []\n    for i in range(1, n + 1):\n        if i % 3 == 0 and i % 5 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(i)\n    return result\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 10.1
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef fib(n):\n    if n <= 0:\n        return 0\n    if n == 1:\n        return 1\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef two_sum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return (seen[complement], i)\n        seen[num] = i\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 15.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\nimport re\n\ndef extract_emails(text):\n    return re.findall(r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}', text)\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 9.0
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```python\ndef sort_asc(lst):\n    return sorted(lst)\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.8
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "450",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 2.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "点数和为 7 的概率是 **1/6**（约 **16.67%**）。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.8
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "21",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "5000",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.5
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "王五",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 13.7
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "`with` 语句用于简化资源管理，确保在使用资源后自动释放（如关闭文件、释放锁等）。它通过上下文管理器（实现 `__enter__` 和 `__exit__` 方法）自动处理资源的获取和清理，即使发生异常也能保证资源被正确释放。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 5.5
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "HTTP 状态码 404 表示“未找到”（Not Found），即服务器无法找到请求的资源。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 12.4
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "TCP 和 UDP 的主要区别如下：\n\n1. **连接方式**：TCP 是面向连接的协议，通信前需建立连接（三次握手）；UDP 是无连接的，直接发送数据。\n2. **可靠性**：TCP 保证数据可靠传输，提供确认、重传和排序机制；UDP 不保证可靠性，可能丢包或乱序。\n3. **传输速度**：TCP 因有连接建立和确认机制，速度较慢；UDP 无额外开销，速度更快。\n4. **数据格式**：TCP 以字节流形式传输，无边界；UDP 以数据报形式传输，保留消息边界。\n5. **适用场景**：TCP 适用于需要可靠传输的场景（如文件传输、网页浏览）；UDP 适用于实时性要求高、可容忍丢包的场景（如视频流、在线游戏）。",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 11.0
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "## Merge vs Rebase\n\n### Merge（合并）\n- 创建一个新的**合并提交**，将两个分支的历史连接起来\n- 保留完整的分支历史，**不改写历史**\n- 适合**公共分支**（多人协作）\n- 命令：`git merge feature-branch`\n\n### Rebase（变基）\n- 将当前分支的提交\"移植\"到目标分支的最新提交上\n- 产生**线性历史**，不创建合并提交\n- **会改写历史**（改变 commit hash）\n- 适合**本地私有分支**，用于整理提交历史\n- 命令：`git rebase main`\n\n### 核心区别\n\n| 特性 | Merge | Rebase |\n|------|-------|--------|\n| 历史结构 | 分叉（有合并节点） | 线性 |\n| 改写历史 | 否 | 是 |\n| 适用场景 | 共享分支 | 本地分支 |\n| 协作安全性 | 安全 | 不安全（不要对已推送的分支 rebase） |\n\n### 简单记忆\n- **Merge** = 保留历史，安全但历史较乱\n- **Rebase** = 整理历史，干净但有风险",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 12.2
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "```json\n{\"name\": \"小明\", \"age\": 25, \"city\": \"广州\"}\n```",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.7
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "主题：请假申请\n\n尊敬的经理：\n\n您好！因个人身体不适，需前往医院就诊，特申请请假一天，时间为2026年7月15日（周三）。\n\n请假期间，我的工作已委托同事张三代为处理，紧急事务可随时通过电话与我联系。\n\n恳请批准，谢谢！\n\n此致\n敬礼\n\n[您的姓名]\n[部门]\n[日期]",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 10.3
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "This project needs to be completed within three days, otherwise the client will cancel the order.",
+        "feedback": "",
+        "attempts": 1,
+        "seconds": 8.7
+      },
+      {
+        "passed": true,
+        "score": 1.0,
+        "answer": "以下是 MySQL 性能优化的 3 条建议：\n\n1. **合理使用索引**：为高频查询的 WHERE、JOIN 和 ORDER BY 字段创建索引，避免全表扫描，显著提升查询效率。\n\n2. **分析并优化慢查询**：开启慢查询日志，使用 EXPLAIN 分析执行计划，识别性能瓶颈并进行 SQL 语句优化。\n\n3. **合理配置缓存**：调整 query_cache 和 buffer pool 等缓存参数，减少磁盘 I/O，提升数据读取速度。",
+        "feedback": "",
+        "attempts": 2,
+        "seconds": 18.3
+      }
+    ]
+  }
+}

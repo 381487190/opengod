@@ -1,0 +1,195 @@
+[
+  {
+    "id": "code_is_prime",
+    "name": "素数判断函数",
+    "category": "code",
+    "prompt": "写一个 Python 函数 is_prime(n)，判断正整数 n 是否为素数。只输出函数代码，不要其他内容。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "is_prime(2)", "expect": true},
+      {"input": "is_prime(97)", "expect": true},
+      {"input": "is_prime(91)", "expect": false},
+      {"input": "is_prime(1)", "expect": false},
+      {"input": "is_prime(9973)", "expect": true}
+    ]
+  },
+  {
+    "id": "code_reverse_bug",
+    "name": "修复反转字符串 bug",
+    "category": "code",
+    "prompt": "下面这个反转字符串的函数有 bug，请修复它。只输出修复后的完整函数代码，不要其他内容。\ndef reverse(s):\n    result = ''\n    for i in range(len(s)-1, -1, -2):\n        result += s[i]\n    return result",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "reverse('abc')", "expect": "cba"},
+      {"input": "reverse('hello')", "expect": "olleh"},
+      {"input": "reverse('a')", "expect": "a"},
+      {"input": "reverse('')", "expect": ""}
+    ]
+  },
+  {
+    "id": "code_fizzbuzz",
+    "name": "FizzBuzz",
+    "category": "code",
+    "prompt": "写一个 Python 函数 fizzbuzz(n)，返回从 1 到 n 的列表：3 的倍数替换为 'Fizz'，5 的倍数替换为 'Buzz'，同时是 3 和 5 的倍数替换为 'FizzBuzz'。只输出函数代码。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "fizzbuzz(5)", "expect": [1, 2, "Fizz", 4, "Buzz"]},
+      {"input": "fizzbuzz(15)[-1]", "expect": "FizzBuzz"},
+      {"input": "fizzbuzz(3)[2]", "expect": "Fizz"}
+    ]
+  },
+  {
+    "id": "code_fib",
+    "name": "斐波那契数列",
+    "category": "code",
+    "prompt": "写一个 Python 函数 fib(n)，返回斐波那契数列第 n 项（定义 fib(0)=0, fib(1)=1）。只输出函数代码。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "fib(10)", "expect": 55},
+      {"input": "fib(20)", "expect": 6765},
+      {"input": "fib(30)", "expect": 832040},
+      {"input": "fib(1)", "expect": 1}
+    ]
+  },
+  {
+    "id": "code_two_sum",
+    "name": "两数之和",
+    "category": "code",
+    "prompt": "写一个 Python 函数 two_sum(nums, target)，在列表 nums 中找出两个数使其和等于 target，返回它们的下标元组 (i, j)，其中 i < j。只输出函数代码。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "two_sum([2,7,11,15], 9)", "expect": [0, 1]},
+      {"input": "two_sum([3,2,4], 6)", "expect": [1, 2]},
+      {"input": "two_sum([1,1,1], 2)", "expect": [0, 1]}
+    ]
+  },
+  {
+    "id": "code_extract_emails",
+    "name": "提取邮箱地址",
+    "category": "code",
+    "prompt": "写一个 Python 函数 extract_emails(text)，返回文本中所有邮箱地址组成的列表。只输出函数代码。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "extract_emails('联系 a@b.com 或 c.d@e.cn 获取详情')", "expect": ["a@b.com", "c.d@e.cn"]},
+      {"input": "extract_emails('无邮箱')", "expect": []}
+    ]
+  },
+  {
+    "id": "code_sort",
+    "name": "升序排序",
+    "category": "code",
+    "prompt": "写一个 Python 函数 sort_asc(lst)，对列表进行升序排序并返回新列表。只输出函数代码。",
+    "verify_type": "exec_python",
+    "tests": [
+      {"input": "sort_asc([3,1,2])", "expect": [1, 2, 3]},
+      {"input": "sort_asc([5,5,2,9])", "expect": [2, 5, 5, 9]},
+      {"input": "sort_asc([])", "expect": []}
+    ]
+  },
+  {
+    "id": "math_calc",
+    "name": "混合运算",
+    "category": "math",
+    "prompt": "计算：17 × 23 - 45 ÷ 9 + 8² 的结果是多少？只输出数字。",
+    "verify_type": "exact",
+    "answer": "450"
+  },
+  {
+    "id": "math_dice",
+    "name": "骰子概率",
+    "category": "math",
+    "prompt": "掷两个六面骰子，点数和为 7 的概率是多少？请用分数或百分比形式给出答案。",
+    "verify_type": "contains",
+    "groups": [["1/6", "0.166", "16.7%"]]
+  },
+  {
+    "id": "math_fib_next",
+    "name": "数列下一项",
+    "category": "math",
+    "prompt": "数列 1, 1, 2, 3, 5, 8, 13 的下一个数是多少？只输出数字。",
+    "verify_type": "exact",
+    "answer": "21"
+  },
+  {
+    "id": "math_unit",
+    "name": "单位换算",
+    "category": "math",
+    "prompt": "5 公里等于多少米？只输出数字。",
+    "verify_type": "contains",
+    "groups": [["5000"]]
+  },
+  {
+    "id": "logic_theft",
+    "name": "逻辑推理小偷",
+    "category": "math",
+    "prompt": "张三、李四、王五三人中有一人是小偷。张三说：我不是小偷。李四说：张三是小偷。王五说：我不是小偷。已知三人中只有一人说真话，谁是小偷？只回答人名。",
+    "verify_type": "contains",
+    "groups": [["王五"]]
+  },
+  {
+    "id": "fact_with_stmt",
+    "name": "Python with 语句",
+    "category": "fact",
+    "prompt": "Python 中 with 语句的作用是什么？",
+    "verify_type": "contains",
+    "groups": [["上下文", "资源"], ["异常", "finally", "释放"]]
+  },
+  {
+    "id": "fact_http404",
+    "name": "HTTP 404",
+    "category": "fact",
+    "prompt": "HTTP 状态码 404 表示什么？",
+    "verify_type": "contains",
+    "groups": [["未找到", "不存在", "not found", "NOT FOUND"]]
+  },
+  {
+    "id": "fact_tcp_udp",
+    "name": "TCP 与 UDP 区别",
+    "category": "fact",
+    "prompt": "TCP 和 UDP 的主要区别是什么？",
+    "verify_type": "contains",
+    "groups": [["连接"], ["可靠"], ["握手", "三次"]]
+  },
+  {
+    "id": "fact_git_merge_rebase",
+    "name": "Git merge 与 rebase",
+    "category": "fact",
+    "prompt": "Git 中 merge 和 rebase 的区别是什么？",
+    "verify_type": "contains",
+    "groups": [["历史", "历史线"], ["重放", "线性"], ["合并"]]
+  },
+  {
+    "id": "fmt_json",
+    "name": "文本转 JSON",
+    "category": "fmt",
+    "prompt": "把下面信息转换成 JSON 对象，必须包含 name、age、city 三个字段，只输出 JSON：\n小明今年 25 岁，住在广州。",
+    "verify_type": "json_valid",
+    "fields": ["name", "age", "city"]
+  },
+  {
+    "id": "fmt_email",
+    "name": "请假邮件",
+    "category": "fmt",
+    "prompt": "写一封向经理请假的邮件：需要包含以'主题：'开头的主题行，正文说明请假原因和时间。",
+    "verify_type": "regex",
+    "patterns": ["主题\\s*[:：]", "请假", "[^\\n]{30,}"]
+  },
+  {
+    "id": "fmt_translate",
+    "name": "中译英",
+    "category": "fmt",
+    "prompt": "把下面这句话翻译成英文：这个项目需要在三天内完成，否则客户会取消订单。",
+    "verify_type": "contains",
+    "groups": [["project"], ["three days", "3 days"]]
+  },
+  {
+    "id": "fmt_mysql",
+    "name": "MySQL 优化建议",
+    "category": "fmt",
+    "prompt": "请列出至少 3 条 MySQL 性能优化建议。",
+    "verify_type": "count",
+    "min": 3,
+    "keywords": ["索引", "缓存", "慢查询", "分区", "连接池", "explain"],
+    "min_keywords": 3
+  }
+]
